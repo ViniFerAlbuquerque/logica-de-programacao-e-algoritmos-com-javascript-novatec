@@ -132,31 +132,11 @@ section {
        }
 }
 
-footer {
-    background-color: #343a40;
-    color: #adb5bd;
-    padding: 10px 10px;
-    text-align: center;
-    /* margin-top: auto; */
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 20px;
-}
-
 h3 {
     margin-top: 40px;
     font-size: 1.4em;
     color: #6c757d; 
 }
-
-footer p {
-    margin: 0;
-    font-size: 0.85em;
-    animation: colorChange 8s infinite alternate ease-in-out;
-}
-
 
 @keyframes colorChange {
     0% {
@@ -171,4 +151,44 @@ footer p {
     100% {
         color: #adb5bd;
     }
+}
+
+footer {
+    background-color: #343a40;
+    color: #adb5bd;
+    padding: 9px 10px;
+    width: 100%;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column; /* Um embaixo do outro no mobile */
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* Espaço entre os parágrafos no mobile */
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.85em;
+    animation: colorChange 8s infinite alternate ease-in-out;
+}
+
+@media (min-width: 768px) {
+    .footer-content {
+        flex-direction: row; /* Ficam lado a lado */
+        gap: 12px;           /* Espaçamento entre o texto e a barra */
+    }
+
+    /* Adiciona a barra "|" apenas no parágrafo que NÃO for o último */
+    .footer-content p:not(:last-child)::after {
+        content: "|";
+        margin-left: 12px;
+        color: #6c757d;      /* Cor da barra separadora */
+    }
+}
+
+a {
+    color: #D4ECFB;
+    text-decoration: none;
 }
