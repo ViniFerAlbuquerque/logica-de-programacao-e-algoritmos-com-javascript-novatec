@@ -463,6 +463,8 @@ Essa linha usa Array.prototype.find() para procurar um candidato com o mesmo nom
 [exibir-uma-arvore-de-estrelas](cap07/ex7_10/)
 
 <h4> 7.10- Exercícios Strings e datas!</h4>
+
+[programa-criptografia](cap07/resp7_a/)
 <h4> 7.11- Considerações finais de Strings e datas</h4>
 <h3>8 CAPÍTULO 8 ■ Funções e eventos!</h3>
 <hr>
